@@ -1,0 +1,12 @@
+pandas
+numpy
+jupyter
+pyspark
+fastapi
+uvicorn
+scikit-learn
+matplotlib
+sqlalchemy
+pydantic
+pytest
+schedule

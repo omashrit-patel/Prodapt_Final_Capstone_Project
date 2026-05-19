@@ -1,0 +1,21 @@
+grid_id,region_name,city
+1,North-1,New York
+2,North-2,New York
+3,North-3,New York
+4,North-4,New York
+5,South-1,Miami
+6,South-2,Miami
+7,South-3,Miami
+8,South-4,Miami
+9,East-1,Boston
+10,East-2,Boston
+11,East-3,Boston
+12,East-4,Boston
+13,West-1,Seattle
+14,West-2,Seattle
+15,West-3,Seattle
+16,West-4,Seattle
+17,Central-1,Chicago
+18,Central-2,Chicago
+19,Central-3,Chicago
+20,Central-4,Chicago
